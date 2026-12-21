@@ -1,2 +1,3 @@
 *.psd
 *.ttf.stat.yaml
+.DS_Store
